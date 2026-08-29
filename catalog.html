@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Properties — HOMEGOAT</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar">
+<button class="hamburger">☰</button><a class="logo" href="index.html">HOMEGOAT<span>.</span></a>
+<div class="search"><input id="search" placeholder="Search properties, locations..."><button onclick="render()">⌕</button></div>
+<nav><a href="index.html">Home</a><a class="active" href="catalog.html">Categories</a><a href="catalog.html">Search</a><a href="admin.html">Admin</a></nav>
+</header>
+<main class="catalog-page"><div class="catalog-title"><h1>Properties</h1><p>Find a property that fits your life.</p></div>
+<div class="filters"><select id="type"><option value="">All categories</option><option>Apartment</option><option>Villa</option><option>House</option><option>Plot</option></select><select id="location"><option value="">All locations</option><option>Chennai</option><option>Coimbatore</option><option>Erode</option><option>Bengaluru</option></select><button onclick="render()">Search</button></div>
+<div id="results" class="cards catalog-cards"></div></main>
+<script src="data.js"></script><script src="app.js"></script><script>initCatalog()</script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HOMEGOAT — Real Estate</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="hamburger" aria-label="Menu">☰</button>
+  <a class="logo" href="index.html">HOMEGOAT<span>.</span></a>
+  <div class="search"><input id="homeSearch" placeholder="Search properties, locations..."><button onclick="doSearch(document.getElementById('homeSearch').value)">⌕</button></div>
+  <nav><a class="active" href="index.html">Home</a><a href="catalog.html">Categories</a><a href="catalog.html">Search</a><a href="admin.html">Admin</a></nav>
+</header>
+
+<section class="hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <div class="label">FEATURED</div>
+      <h1>REAL ESTATE</h1>
+      <p>Discover your next home, apartment, villa or plot. A fast, clean property catalog experience built for the web.</p>
+      <div class="hero-buttons"><a href="catalog.html" class="white-btn">Browse properties</a><a href="catalog.html" class="dark-btn">Explore</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="catalog-section">
+  <div class="section-head"><h2>Featured</h2><a href="catalog.html">View all →</a></div>
+  <div id="featured" class="cards"></div>
+</section>
+
+<section class="catalog-section">
+  <div class="section-head"><h2>Latest</h2><a href="catalog.html">Browse →</a></div>
+  <div id="latest" class="cards"></div>
+</section>
+
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

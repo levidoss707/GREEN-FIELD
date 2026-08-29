@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Admin — HOMEGOAT</title><link rel="stylesheet" href="style.css"></head>
+<body class="admin-body">
+<header class="topbar"><button class="hamburger">☰</button><a class="logo" href="index.html">HOMEGOAT<span>.</span></a><div class="admin-label">LOCAL ADMIN</div><a class="admin-view" href="index.html">View site ↗</a></header>
+<main class="admin-layout">
+<aside class="admin-side"><div class="side-title">CONTROL PANEL</div><button class="side-btn selected" data-tab="properties" onclick="showAdminTab('properties')">▣ Properties</button><button class="side-btn" data-tab="enquiries" onclick="showAdminTab('enquiries')">✉ Enquiries</button><button class="side-btn" onclick="resetAdmin();document.getElementById('editor').scrollIntoView({behavior:'smooth'})">＋ Add property</button><button class="side-btn logout" onclick="logoutAdmin()">↪ Logout</button></aside>
+<section class="admin-main">
+<div class="admin-head"><div><div class="admin-kicker">LOCAL ADMIN PANEL</div><h1>Property manager</h1><p>Manage your catalog directly from this device.</p></div><button class="add-btn" onclick="resetAdmin();document.getElementById('editor').scrollIntoView({behavior:'smooth'})">＋ Add property</button></div>
+<div id="stats" class="stats"></div>
+<div id="properties" class="admin-section shown"><div class="admin-card"><div class="card-head"><h2>Properties</h2><span>Local catalog</span></div><div id="adminList"></div></div></div>
+<div id="enquiries" class="admin-section"><div class="admin-card"><div class="card-head"><h2>Enquiries</h2><span>Saved locally</span></div><div id="enquiryList"></div></div></div>
+<div id="editor" class="admin-card editor"><div class="card-head"><h2 id="formHeading">Add property</h2><span>Changes are saved on this browser</span></div>
+<form id="adminForm"><input type="hidden" id="editId"><div class="admin-grid">
+<label>Name<input id="name" required placeholder="Skyline Residency"></label><label>Year<input id="year" value="2026"></label>
+<label>Category<select id="type"><option>APARTMENT</option><option>VILLA</option><option>HOUSE</option><option>PLOT</option></select></label>
+<label>Location<input id="location" required placeholder="CHENNAI"></label><label>Price<input id="price" required placeholder="₹78 L"></label><label>Rating<input id="rating" placeholder="8.8"></label>
+<label>Image URL<input id="image" required placeholder="https://..."></label><label>Area<input id="area" placeholder="1450 sq.ft"></label>
+<label>Bedrooms<input id="beds" placeholder="3"></label><label>Bathrooms<input id="baths" placeholder="2"></label></div>
+<label>Description<textarea id="desc" placeholder="Property description..."></textarea>
+<label class="feature-check"><input id="featured" type="checkbox" checked> Show in Featured</label>
+<div class="form-actions"><button type="button" class="cancel" onclick="resetAdmin()">Clear</button><button id="saveBtn" class="save">Publish property</button></div></form></div>
+</section></main>
+<script src="data.js"></script><script src="app.js"></script><script>adminInit()</script></body></html>
